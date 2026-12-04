@@ -1,1911 +1,11 @@
 {
   "ok": true,
-  "checkedAt": "2026-12-03T11:28:23.900212+00:00",
+  "checkedAt": "2026-12-04T07:22:12.837850+00:00",
   "source": "https://eggipedia.com/spawns",
   "paused": false,
   "noHistory": true,
-  "parsedNow": 333,
+  "parsedNow": 334,
   "spawns": [
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T05:40:05.000Z",
-      "ts": 1795930805000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T05:35:05.000Z",
-      "ts": 1795930505000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/stag-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T05:20:06.000Z",
-      "ts": 1795929606000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/el-maja-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T05:20:06.000Z",
-      "ts": 1795929606000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T05:15:06.000Z",
-      "ts": 1795929306000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T05:10:05.000Z",
-      "ts": 1795929005000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T05:05:05.000Z",
-      "ts": 1795928705000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/eternal-lunar-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T05:00:05.000Z",
-      "ts": 1795928405000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/phoenix-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T04:50:04.000Z",
-      "ts": 1795927804000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T04:30:05.000Z",
-      "ts": 1795926605000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T04:25:06.000Z",
-      "ts": 1795926306000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/skeleton-horse-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T04:25:06.000Z",
-      "ts": 1795926306000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T04:20:06.000Z",
-      "ts": 1795926006000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T04:20:06.000Z",
-      "ts": 1795926006000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T04:15:05.000Z",
-      "ts": 1795925705000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-29T04:10:08.000Z",
-      "ts": 1795925408000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/stag-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T04:05:12.000Z",
-      "ts": 1795925112000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T04:05:12.000Z",
-      "ts": 1795925112000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T04:05:12.000Z",
-      "ts": 1795925112000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T04:05:12.000Z",
-      "ts": 1795925112000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T04:00:09.000Z",
-      "ts": 1795924809000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T04:00:09.000Z",
-      "ts": 1795924809000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T03:55:04.000Z",
-      "ts": 1795924504000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T03:30:08.000Z",
-      "ts": 1795923008000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T03:30:08.000Z",
-      "ts": 1795923008000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T03:25:05.000Z",
-      "ts": 1795922705000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T03:10:05.000Z",
-      "ts": 1795921805000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/oni-tiger-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T03:05:04.000Z",
-      "ts": 1795921504000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T03:00:04.000Z",
-      "ts": 1795921204000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T02:55:06.000Z",
-      "ts": 1795920906000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/lava-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T02:55:06.000Z",
-      "ts": 1795920906000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/ice-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Snow",
-      "loc": "Snow",
-      "timeText": "2026-11-29T02:50:06.000Z",
-      "ts": 1795920606000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Snow",
-      "loc": "Snow",
-      "timeText": "2026-11-29T02:50:06.000Z",
-      "ts": 1795920606000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T02:45:05.000Z",
-      "ts": 1795920305000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T02:20:05.000Z",
-      "ts": 1795918805000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T02:15:11.000Z",
-      "ts": 1795918511000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/eternal-lunar-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T02:10:05.000Z",
-      "ts": 1795918205000,
-      "source": "Eggipedia JSON",
-      "t": 1795946977242
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T18:40:05.000Z",
-      "ts": 1795977605000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T18:30:06.000Z",
-      "ts": 1795977006000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T18:30:06.000Z",
-      "ts": 1795977006000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T18:20:06.000Z",
-      "ts": 1795976406000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T18:05:05.000Z",
-      "ts": 1795975505000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/stag-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T18:00:08.000Z",
-      "ts": 1795975208000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/celestial-sunlion-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T18:00:08.000Z",
-      "ts": 1795975208000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T17:55:04.000Z",
-      "ts": 1795974904000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T17:45:05.000Z",
-      "ts": 1795974305000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/stag-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T17:40:06.000Z",
-      "ts": 1795974006000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T17:30:05.000Z",
-      "ts": 1795973405000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T17:20:06.000Z",
-      "ts": 1795972806000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T17:20:06.000Z",
-      "ts": 1795972806000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T17:15:06.000Z",
-      "ts": 1795972506000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T17:05:10.000Z",
-      "ts": 1795971910000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T17:05:10.000Z",
-      "ts": 1795971910000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T17:05:10.000Z",
-      "ts": 1795971910000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/eternal-lunar-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T17:05:10.000Z",
-      "ts": 1795971910000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T16:55:05.000Z",
-      "ts": 1795971305000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/yeti-egg-s.webp",
-      "rarity": null,
-      "biome": "Snow",
-      "loc": "Snow",
-      "timeText": "2026-11-29T16:40:08.000Z",
-      "ts": 1795970408000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Snow",
-      "loc": "Snow",
-      "timeText": "2026-11-29T16:40:08.000Z",
-      "ts": 1795970408000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/centaur-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T16:25:06.000Z",
-      "ts": 1795969506000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T16:25:06.000Z",
-      "ts": 1795969506000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T16:15:07.000Z",
-      "ts": 1795968907000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T15:55:05.000Z",
-      "ts": 1795967705000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T15:50:05.000Z",
-      "ts": 1795967405000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T15:35:05.000Z",
-      "ts": 1795966505000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T15:25:05.000Z",
-      "ts": 1795965905000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T15:20:05.000Z",
-      "ts": 1795965605000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/stag-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T15:15:05.000Z",
-      "ts": 1795965305000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/phoenix-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T15:10:06.000Z",
-      "ts": 1795965006000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T15:10:06.000Z",
-      "ts": 1795965006000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T15:05:05.000Z",
-      "ts": 1795964705000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T15:00:05.000Z",
-      "ts": 1795964405000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T14:55:05.000Z",
-      "ts": 1795964105000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/phoenix-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T14:40:07.000Z",
-      "ts": 1795963207000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T14:40:07.000Z",
-      "ts": 1795963207000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T14:25:07.000Z",
-      "ts": 1795962307000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T14:25:07.000Z",
-      "ts": 1795962307000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T14:20:05.000Z",
-      "ts": 1795962005000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T13:50:08.000Z",
-      "ts": 1795960208000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/celestial-sunlion-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T13:50:06.000Z",
-      "ts": 1795960206000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T13:40:05.000Z",
-      "ts": 1795959605000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/stag-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T13:35:08.000Z",
-      "ts": 1795959308000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T13:30:05.000Z",
-      "ts": 1795959005000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T13:25:07.000Z",
-      "ts": 1795958707000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T13:25:07.000Z",
-      "ts": 1795958707000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-29T13:20:05.000Z",
-      "ts": 1795958405000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T13:15:08.000Z",
-      "ts": 1795958108000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T13:10:06.000Z",
-      "ts": 1795957806000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/stag-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T13:05:05.000Z",
-      "ts": 1795957505000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T13:00:05.000Z",
-      "ts": 1795957205000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T12:55:18.000Z",
-      "ts": 1795956918000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/ice-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Snow",
-      "loc": "Snow",
-      "timeText": "2026-11-29T12:50:18.000Z",
-      "ts": 1795956618000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T12:45:08.000Z",
-      "ts": 1795956308000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T12:45:08.000Z",
-      "ts": 1795956308000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/celestial-sunlion-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T12:40:06.000Z",
-      "ts": 1795956006000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T12:35:20.000Z",
-      "ts": 1795955720000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T12:35:20.000Z",
-      "ts": 1795955720000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T12:25:05.000Z",
-      "ts": 1795955105000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T12:20:05.000Z",
-      "ts": 1795954805000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T12:15:05.000Z",
-      "ts": 1795954505000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T12:10:05.000Z",
-      "ts": 1795954205000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/yeti-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T12:05:22.000Z",
-      "ts": 1795953922000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T12:05:22.000Z",
-      "ts": 1795953922000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/yeti-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T11:55:09.000Z",
-      "ts": 1795953309000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T11:55:09.000Z",
-      "ts": 1795953309000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T11:55:09.000Z",
-      "ts": 1795953309000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T11:50:05.000Z",
-      "ts": 1795953005000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T11:45:05.000Z",
-      "ts": 1795952705000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T11:40:06.000Z",
-      "ts": 1795952406000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T11:40:06.000Z",
-      "ts": 1795952406000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/king-snake-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T11:25:08.000Z",
-      "ts": 1795951508000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T11:25:08.000Z",
-      "ts": 1795951508000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T11:25:08.000Z",
-      "ts": 1795951508000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T11:10:05.000Z",
-      "ts": 1795950605000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T10:50:06.000Z",
-      "ts": 1795949406000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T10:50:06.000Z",
-      "ts": 1795949406000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T10:30:05.000Z",
-      "ts": 1795948205000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T10:25:04.000Z",
-      "ts": 1795947904000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T10:15:05.000Z",
-      "ts": 1795947305000,
-      "source": "Eggipedia JSON",
-      "t": 1795977720983
-    },
-    {
-      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-30T00:50:06.000Z",
-      "ts": 1795999806000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/centaur-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-30T00:35:05.000Z",
-      "ts": 1795998905000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-30T00:30:05.000Z",
-      "ts": 1795998605000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-30T00:20:06.000Z",
-      "ts": 1795998006000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-30T00:20:06.000Z",
-      "ts": 1795998006000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-30T00:10:06.000Z",
-      "ts": 1795997406000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/eternal-lunar-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-30T00:10:06.000Z",
-      "ts": 1795997406000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-30T00:00:08.000Z",
-      "ts": 1795996808000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/celestial-sunlion-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-30T00:00:08.000Z",
-      "ts": 1795996808000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-30T00:00:08.000Z",
-      "ts": 1795996808000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/stag-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T23:55:08.000Z",
-      "ts": 1795996508000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T23:55:08.000Z",
-      "ts": 1795996508000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T23:55:08.000Z",
-      "ts": 1795996508000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/mosasaurus-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T23:40:06.000Z",
-      "ts": 1795995606000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T23:40:06.000Z",
-      "ts": 1795995606000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T23:25:05.000Z",
-      "ts": 1795994705000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T23:15:06.000Z",
-      "ts": 1795994106000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T23:15:06.000Z",
-      "ts": 1795994106000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T23:10:06.000Z",
-      "ts": 1795993806000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T23:10:06.000Z",
-      "ts": 1795993806000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T23:05:05.000Z",
-      "ts": 1795993505000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T23:00:05.000Z",
-      "ts": 1795993205000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-29T22:55:06.000Z",
-      "ts": 1795992906000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/eternal-lunar-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-29T22:55:06.000Z",
-      "ts": 1795992906000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T22:45:09.000Z",
-      "ts": 1795992309000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T22:45:05.000Z",
-      "ts": 1795992305000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T22:35:07.000Z",
-      "ts": 1795991707000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T22:20:09.000Z",
-      "ts": 1795990809000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/razorfang-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T22:20:09.000Z",
-      "ts": 1795990809000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T22:10:05.000Z",
-      "ts": 1795990205000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/phoenix-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T21:55:06.000Z",
-      "ts": 1795989306000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/celestial-sunlion-egg-s.webp",
-      "rarity": null,
-      "biome": "Enchanted Forest",
-      "loc": "Enchanted Forest",
-      "timeText": "2026-11-29T21:50:06.000Z",
-      "ts": 1795989006000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T21:30:06.000Z",
-      "ts": 1795987806000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/razorfang-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T21:30:06.000Z",
-      "ts": 1795987806000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-29T21:15:05.000Z",
-      "ts": 1795986905000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T21:05:10.000Z",
-      "ts": 1795986310000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Prehistoric",
-      "loc": "Prehistoric",
-      "timeText": "2026-11-29T21:05:10.000Z",
-      "ts": 1795986310000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/phoenix-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T21:05:05.000Z",
-      "ts": 1795986305000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T21:00:06.000Z",
-      "ts": 1795986006000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T21:00:06.000Z",
-      "ts": 1795986006000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T20:55:05.000Z",
-      "ts": 1795985705000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/lava-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Volcano",
-      "loc": "Volcano",
-      "timeText": "2026-11-29T20:45:05.000Z",
-      "ts": 1795985105000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T20:40:06.000Z",
-      "ts": 1795984806000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T20:25:05.000Z",
-      "ts": 1795983905000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T20:15:05.000Z",
-      "ts": 1795983305000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T20:10:05.000Z",
-      "ts": 1795983005000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/yeti-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T20:05:06.000Z",
-      "ts": 1795982706000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Cosmic",
-      "loc": "Cosmic",
-      "timeText": "2026-11-29T20:05:06.000Z",
-      "ts": 1795982706000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/yeti-egg-s.webp",
-      "rarity": null,
-      "biome": "Snow",
-      "loc": "Snow",
-      "timeText": "2026-11-29T20:00:06.000Z",
-      "ts": 1795982406000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Snow",
-      "loc": "Snow",
-      "timeText": "2026-11-29T20:00:06.000Z",
-      "ts": 1795982406000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T19:55:06.000Z",
-      "ts": 1795982106000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-29T19:35:05.000Z",
-      "ts": 1795980905000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-29T19:15:06.000Z",
-      "ts": 1795979706000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-29T19:15:06.000Z",
-      "ts": 1795979706000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/ice-dragon-egg-s.webp",
-      "rarity": null,
-      "biome": "Snow",
-      "loc": "Snow",
-      "timeText": "2026-11-29T19:05:05.000Z",
-      "ts": 1795979105000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
-      "rarity": null,
-      "biome": "Angels & Demons",
-      "loc": "Angels & Demons",
-      "timeText": "2026-11-29T19:00:06.000Z",
-      "ts": 1795978806000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/stag-egg-s.webp",
-      "rarity": null,
-      "biome": "Cherry Blossom",
-      "loc": "Cherry Blossom",
-      "timeText": "2026-11-29T18:55:04.000Z",
-      "ts": 1795978504000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T18:50:08.000Z",
-      "ts": 1795978208000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/phoenix-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T18:50:08.000Z",
-      "ts": 1795978208000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/nightflame-egg-s.webp",
-      "rarity": null,
-      "biome": "Titan Temple",
-      "loc": "Titan Temple",
-      "timeText": "2026-11-29T18:50:08.000Z",
-      "ts": 1795978208000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "/images/sae/eggs/kraken-egg-s.webp",
-      "rarity": null,
-      "biome": "Abyss Ocean",
-      "loc": "Abyss Ocean",
-      "timeText": "2026-11-29T18:45:05.000Z",
-      "ts": 1795977905000,
-      "source": "Eggipedia JSON",
-      "t": 1795999883372
-    },
-    {
-      "egg": "TRex",
-      "rarity": "secret",
-      "biome": "prehistoric",
-      "loc": "prehistoric",
-      "timeText": "2026-09-27T14:00:02.085Z",
-      "ts": 1790517602085,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "Mosasaurus",
-      "rarity": "eternal",
-      "biome": "prehistoric",
-      "loc": "prehistoric",
-      "timeText": "2026-09-27T14:00:02.085Z",
-      "ts": 1790517602085,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "Cosmic Dragon",
-      "rarity": "secret",
-      "biome": "cosmic",
-      "loc": "cosmic",
-      "timeText": "2026-09-27T14:00:02.085Z",
-      "ts": 1790517602085,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "Mutant Shark",
-      "rarity": "secret",
-      "biome": "titan-temple",
-      "loc": "titan-temple",
-      "timeText": "2026-09-27T13:40:02.238Z",
-      "ts": 1790516402238,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "Cerberus",
-      "rarity": "secret",
-      "biome": "volcano",
-      "loc": "volcano",
-      "timeText": "2026-09-27T13:40:02.238Z",
-      "ts": 1790516402238,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "Cerberus",
-      "rarity": "secret",
-      "biome": "volcano",
-      "loc": "volcano",
-      "timeText": "2026-09-27T13:30:02.063Z",
-      "ts": 1790515802063,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "Stag",
-      "rarity": "secret",
-      "biome": "cherry-blossom",
-      "loc": "cherry-blossom",
-      "timeText": "2026-09-27T13:15:02.268Z",
-      "ts": 1790514902268,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "Kraken",
-      "rarity": "secret",
-      "biome": "abyss-ocean",
-      "loc": "abyss-ocean",
-      "timeText": "2026-09-27T13:05:02.159Z",
-      "ts": 1790514302159,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "TRex",
-      "rarity": "secret",
-      "biome": "prehistoric",
-      "loc": "prehistoric",
-      "timeText": "2026-09-27T13:05:02.159Z",
-      "ts": 1790514302159,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "Gargoyle",
-      "rarity": "secret",
-      "biome": "angels-and-demons",
-      "loc": "angels-and-demons",
-      "timeText": "2026-09-27T13:05:02.158Z",
-      "ts": 1790514302158,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
-    {
-      "egg": "RazorFang",
-      "rarity": "secret",
-      "biome": "angels-and-demons",
-      "loc": "angels-and-demons",
-      "timeText": "2026-09-27T12:40:02.213Z",
-      "ts": 1790512802213,
-      "source": "SaneStats history",
-      "t": 1795999883372
-    },
     {
       "egg": "Cosmic Dragon",
       "rarity": "secret",
@@ -10005,6 +8105,1906 @@
       "ts": 1795790405000,
       "source": "Eggipedia JSON",
       "t": 1796297303900
+    },
+    {
+      "egg": "/images/sae/eggs/yeti-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T07:10:08.000Z",
+      "ts": 1796368208000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T07:10:08.000Z",
+      "ts": 1796368208000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pegasus-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T07:00:06.000Z",
+      "ts": 1796367606000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T07:00:06.000Z",
+      "ts": 1796367606000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T06:50:09.000Z",
+      "ts": 1796367009000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/razorfang-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T06:50:09.000Z",
+      "ts": 1796367009000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-04T06:45:11.000Z",
+      "ts": 1796366711000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-04T06:45:11.000Z",
+      "ts": 1796366711000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/ice-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-04T06:45:11.000Z",
+      "ts": 1796366711000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T06:40:05.000Z",
+      "ts": 1796366405000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mosasaurus-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T06:25:05.000Z",
+      "ts": 1796365505000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T06:15:05.000Z",
+      "ts": 1796364905000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-04T06:10:06.000Z",
+      "ts": 1796364606000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T05:55:05.000Z",
+      "ts": 1796363705000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/phoenix-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T05:40:05.000Z",
+      "ts": 1796362805000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/el-maja-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-04T05:30:07.000Z",
+      "ts": 1796362207000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-04T05:30:07.000Z",
+      "ts": 1796362207000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T05:05:05.000Z",
+      "ts": 1796360705000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T05:00:07.000Z",
+      "ts": 1796360407000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T04:40:09.000Z",
+      "ts": 1796359209000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/centaur-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T04:40:05.000Z",
+      "ts": 1796359205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/centaur-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T04:30:08.000Z",
+      "ts": 1796358608000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/phoenix-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T04:30:08.000Z",
+      "ts": 1796358608000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T04:30:08.000Z",
+      "ts": 1796358608000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T04:25:09.000Z",
+      "ts": 1796358309000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-04T04:20:06.000Z",
+      "ts": 1796358006000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-04T04:20:06.000Z",
+      "ts": 1796358006000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-04T04:05:10.000Z",
+      "ts": 1796357110000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/eternal-lunar-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-04T04:05:05.000Z",
+      "ts": 1796357105000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T04:00:06.000Z",
+      "ts": 1796356806000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T04:00:06.000Z",
+      "ts": 1796356806000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-04T03:50:04.000Z",
+      "ts": 1796356204000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-04T03:35:05.000Z",
+      "ts": 1796355305000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-04T03:30:08.000Z",
+      "ts": 1796355008000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-04T03:30:08.000Z",
+      "ts": 1796355008000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T03:25:05.000Z",
+      "ts": 1796354705000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-04T03:15:07.000Z",
+      "ts": 1796354107000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T03:05:11.000Z",
+      "ts": 1796353511000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T03:05:11.000Z",
+      "ts": 1796353511000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T03:05:11.000Z",
+      "ts": 1796353511000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T03:00:05.000Z",
+      "ts": 1796353205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-04T02:45:05.000Z",
+      "ts": 1796352305000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-04T02:40:11.000Z",
+      "ts": 1796352011000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T02:40:06.000Z",
+      "ts": 1796352006000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T02:40:06.000Z",
+      "ts": 1796352006000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T02:35:04.000Z",
+      "ts": 1796351704000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T02:25:04.000Z",
+      "ts": 1796351104000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/lava-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T02:20:06.000Z",
+      "ts": 1796350806000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-04T02:20:06.000Z",
+      "ts": 1796350806000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-04T02:15:05.000Z",
+      "ts": 1796350505000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-04T02:10:05.000Z",
+      "ts": 1796350205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/skeleton-horse-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-04T01:40:07.000Z",
+      "ts": 1796348407000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-04T01:40:07.000Z",
+      "ts": 1796348407000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T01:35:06.000Z",
+      "ts": 1796348106000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T01:35:06.000Z",
+      "ts": 1796348106000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-04T01:30:05.000Z",
+      "ts": 1796347805000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-04T01:15:05.000Z",
+      "ts": 1796346905000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T01:05:05.000Z",
+      "ts": 1796346305000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T00:55:06.000Z",
+      "ts": 1796345706000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/razorfang-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-04T00:55:06.000Z",
+      "ts": 1796345706000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T00:40:08.000Z",
+      "ts": 1796344808000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/el-maja-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T00:40:08.000Z",
+      "ts": 1796344808000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/nightflame-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T00:40:08.000Z",
+      "ts": 1796344808000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T00:35:07.000Z",
+      "ts": 1796344507000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-04T00:30:05.000Z",
+      "ts": 1796344205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/centaur-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T00:25:07.000Z",
+      "ts": 1796343907000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-04T00:20:06.000Z",
+      "ts": 1796343606000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T00:15:08.000Z",
+      "ts": 1796343308000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pegasus-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-04T00:05:05.000Z",
+      "ts": 1796342705000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T23:55:05.000Z",
+      "ts": 1796342105000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T23:50:05.000Z",
+      "ts": 1796341805000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T23:40:07.000Z",
+      "ts": 1796341207000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T23:40:07.000Z",
+      "ts": 1796341207000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T23:35:05.000Z",
+      "ts": 1796340905000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T23:30:06.000Z",
+      "ts": 1796340606000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/celestial-sunlion-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T23:30:06.000Z",
+      "ts": 1796340606000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/yeti-egg-s.webp",
+      "rarity": null,
+      "biome": "Snow",
+      "loc": "Snow",
+      "timeText": "2026-12-03T23:25:06.000Z",
+      "ts": 1796340306000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T23:15:05.000Z",
+      "ts": 1796339705000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T23:10:07.000Z",
+      "ts": 1796339407000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T23:05:06.000Z",
+      "ts": 1796339106000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T23:00:04.000Z",
+      "ts": 1796338804000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T22:45:10.000Z",
+      "ts": 1796337910000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T22:45:10.000Z",
+      "ts": 1796337910000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T22:40:05.000Z",
+      "ts": 1796337605000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T22:35:05.000Z",
+      "ts": 1796337305000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T22:30:05.000Z",
+      "ts": 1796337005000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T22:15:04.000Z",
+      "ts": 1796336104000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T22:10:04.000Z",
+      "ts": 1796335804000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T21:55:05.000Z",
+      "ts": 1796334905000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/yeti-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T21:45:08.000Z",
+      "ts": 1796334308000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T21:45:08.000Z",
+      "ts": 1796334308000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/phoenix-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-03T21:35:08.000Z",
+      "ts": 1796333708000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-03T21:35:08.000Z",
+      "ts": 1796333708000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T21:25:05.000Z",
+      "ts": 1796333105000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/centaur-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T21:20:08.000Z",
+      "ts": 1796332808000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T21:20:08.000Z",
+      "ts": 1796332808000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T21:05:05.000Z",
+      "ts": 1796331905000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T21:00:07.000Z",
+      "ts": 1796331607000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T20:55:06.000Z",
+      "ts": 1796331306000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/razorfang-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T20:55:06.000Z",
+      "ts": 1796331306000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T20:45:08.000Z",
+      "ts": 1796330708000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T20:35:08.000Z",
+      "ts": 1796330108000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T20:35:08.000Z",
+      "ts": 1796330108000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/razorfang-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T20:35:08.000Z",
+      "ts": 1796330108000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T20:30:05.000Z",
+      "ts": 1796329805000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/el-maja-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T20:25:05.000Z",
+      "ts": 1796329505000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T20:20:05.000Z",
+      "ts": 1796329205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T20:05:05.000Z",
+      "ts": 1796328305000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pegasus-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T20:00:06.000Z",
+      "ts": 1796328006000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T19:35:06.000Z",
+      "ts": 1796326506000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T19:25:07.000Z",
+      "ts": 1796325907000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T19:15:07.000Z",
+      "ts": 1796325307000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T19:15:07.000Z",
+      "ts": 1796325307000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T19:00:05.000Z",
+      "ts": 1796324405000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/centaur-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T18:55:05.000Z",
+      "ts": 1796324105000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T18:45:10.000Z",
+      "ts": 1796323510000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T18:45:10.000Z",
+      "ts": 1796323510000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T18:45:10.000Z",
+      "ts": 1796323510000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T18:40:07.000Z",
+      "ts": 1796323207000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T18:35:05.000Z",
+      "ts": 1796322905000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T18:30:05.000Z",
+      "ts": 1796322605000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T18:25:05.000Z",
+      "ts": 1796322305000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T18:15:06.000Z",
+      "ts": 1796321706000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/celestial-sunlion-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T18:10:05.000Z",
+      "ts": 1796321405000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T17:50:05.000Z",
+      "ts": 1796320205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T17:45:05.000Z",
+      "ts": 1796319905000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/lava-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-03T17:40:05.000Z",
+      "ts": 1796319605000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-03T17:35:07.000Z",
+      "ts": 1796319307000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T17:25:05.000Z",
+      "ts": 1796318705000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/celestial-sunlion-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T17:20:05.000Z",
+      "ts": 1796318405000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T17:10:09.000Z",
+      "ts": 1796317809000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T17:10:09.000Z",
+      "ts": 1796317809000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T17:05:05.000Z",
+      "ts": 1796317505000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T17:00:05.000Z",
+      "ts": 1796317205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pegasus-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T16:55:09.000Z",
+      "ts": 1796316909000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/tralaledon-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T16:55:09.000Z",
+      "ts": 1796316909000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T16:55:09.000Z",
+      "ts": 1796316909000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T16:50:07.000Z",
+      "ts": 1796316607000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gorilla-king-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T16:50:07.000Z",
+      "ts": 1796316607000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T16:40:06.000Z",
+      "ts": 1796316006000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T16:25:05.000Z",
+      "ts": 1796315105000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T16:20:05.000Z",
+      "ts": 1796314805000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T16:15:05.000Z",
+      "ts": 1796314505000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T16:10:07.000Z",
+      "ts": 1796314207000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T16:00:09.000Z",
+      "ts": 1796313609000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/el-maja-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T16:00:09.000Z",
+      "ts": 1796313609000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T16:00:09.000Z",
+      "ts": 1796313609000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T15:55:06.000Z",
+      "ts": 1796313306000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T15:55:06.000Z",
+      "ts": 1796313306000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-03T15:50:05.000Z",
+      "ts": 1796313005000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T15:40:06.000Z",
+      "ts": 1796312406000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T15:35:07.000Z",
+      "ts": 1796312107000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T15:25:05.000Z",
+      "ts": 1796311505000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T15:10:05.000Z",
+      "ts": 1796310605000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/centaur-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T15:05:06.000Z",
+      "ts": 1796310306000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T15:05:06.000Z",
+      "ts": 1796310306000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/eternal-lunar-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T14:55:05.000Z",
+      "ts": 1796309705000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T14:50:07.000Z",
+      "ts": 1796309407000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T14:50:07.000Z",
+      "ts": 1796309407000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T14:45:09.000Z",
+      "ts": 1796309109000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T14:45:09.000Z",
+      "ts": 1796309109000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T14:45:09.000Z",
+      "ts": 1796309109000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/kraken-egg-s.webp",
+      "rarity": null,
+      "biome": "Abyss Ocean",
+      "loc": "Abyss Ocean",
+      "timeText": "2026-12-03T14:35:05.000Z",
+      "ts": 1796308505000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/t-rex-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T14:05:06.000Z",
+      "ts": 1796306706000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T14:05:06.000Z",
+      "ts": 1796306706000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T13:50:07.000Z",
+      "ts": 1796305807000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T13:40:05.000Z",
+      "ts": 1796305205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pegasus-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T13:30:08.000Z",
+      "ts": 1796304608000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T13:30:08.000Z",
+      "ts": 1796304608000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mutant-shark-egg-s.webp",
+      "rarity": null,
+      "biome": "Titan Temple",
+      "loc": "Titan Temple",
+      "timeText": "2026-12-03T13:30:08.000Z",
+      "ts": 1796304608000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T13:25:05.000Z",
+      "ts": 1796304305000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/centaur-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-03T13:10:06.000Z",
+      "ts": 1796303406000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-03T13:10:06.000Z",
+      "ts": 1796303406000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/centaur-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T13:05:08.000Z",
+      "ts": 1796303108000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T13:05:08.000Z",
+      "ts": 1796303108000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T13:05:08.000Z",
+      "ts": 1796303108000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/mosasaurus-egg-s.webp",
+      "rarity": null,
+      "biome": "Prehistoric",
+      "loc": "Prehistoric",
+      "timeText": "2026-12-03T13:00:08.000Z",
+      "ts": 1796302808000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/pure-jellyfish-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T12:50:05.000Z",
+      "ts": 1796302205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T12:45:05.000Z",
+      "ts": 1796301905000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/gargoyle-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T12:40:10.000Z",
+      "ts": 1796301610000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T12:40:10.000Z",
+      "ts": 1796301610000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/cerberus-egg-s.webp",
+      "rarity": null,
+      "biome": "Volcano",
+      "loc": "Volcano",
+      "timeText": "2026-12-03T12:10:05.000Z",
+      "ts": 1796299805000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/stag-egg-s.webp",
+      "rarity": null,
+      "biome": "Cherry Blossom",
+      "loc": "Cherry Blossom",
+      "timeText": "2026-12-03T12:05:05.000Z",
+      "ts": 1796299505000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/centaur-egg-s.webp",
+      "rarity": null,
+      "biome": "Angels & Demons",
+      "loc": "Angels & Demons",
+      "timeText": "2026-12-03T12:00:05.000Z",
+      "ts": 1796299205000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/oni-tiger-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T11:40:06.000Z",
+      "ts": 1796298006000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/starry-fox-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-12-03T11:40:06.000Z",
+      "ts": 1796298006000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/eternal-lunar-dragon-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-12-03T11:35:05.000Z",
+      "ts": 1796297705000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/unicorn-egg-s.webp",
+      "rarity": null,
+      "biome": "Cosmic",
+      "loc": "Cosmic",
+      "timeText": "2026-11-29T08:05:05.000Z",
+      "ts": 1795939505000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/royal-skywhale-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-11-28T20:10:06.000Z",
+      "ts": 1795896606000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
+    },
+    {
+      "egg": "/images/sae/eggs/royal-skywhale-egg-s.webp",
+      "rarity": null,
+      "biome": "Enchanted Forest",
+      "loc": "Enchanted Forest",
+      "timeText": "2026-11-28T17:50:06.000Z",
+      "ts": 1795888206000,
+      "source": "Eggipedia JSON",
+      "t": 1796368932837
     }
   ],
   "diagnostics": {
@@ -10038,9 +10038,9 @@
     "liveJsBytes": 11038,
     "liveJsError": "",
     "spawnJsonUrl": "https://eggipedia.com/live/spawns.json",
-    "spawnJsonBytes": 40397,
+    "spawnJsonBytes": 40713,
     "spawnJsonError": "",
-    "spawnJsonPreview": "{'v': 1, 'updatedAt': '2026-12-03T11:27:28.588Z', 'total': 5000, 'since': '2026-10-29T15:30:06.000Z', 'startedAt': '2026-11-24T20:40:08.875Z', 'discord': 'https://discord.gg/2vjsj8EeDv', 'spawns': [{'id': '1578006670846468107', 'at': '2026-12-03T11:15:05.000Z', 'pet': 'yeti', 'mut': None, 'kg': None, 'biome': 'Snow', 'egg': '/images/sae/eggs/yeti-egg-s.webp'}, {'id': '1578005414568657062', 'at': '2026-12-03T11:10:07.000Z', 'pet': 'cosmic-skeleton-boss', 'mut': None, 'kg': None, 'biome': 'Cosmic', 'egg': '/images/sae/eggs/cosmic-skeleton-boss-egg-s.webp'}, {'id': '1578004155434532894', 'at': '2026-12-03T11:05:05.000Z', 'pet': 'skeleton-horse', 'mut': None, 'kg': None, 'biome': 'Angels & Demons', 'egg': '/images/sae/eggs/skeleton-horse-egg-s.webp'}, {'id': '1578001630882693144', 'at': '2026-12-03T10:55:05.000Z', 'pet': 'pure-jellyfish', 'mut': None, 'kg': None, 'biome': 'Angels & Demons', 'egg': '/images/sae/eggs/pure-jellyfish-egg-s.webp'}, {'id': '1578000383215804437-1', 'at': '2026-12-03T10:50:07.000Z', 'pet': 'stag', 'mut': None, 'kg': None, 'biome': 'Prehistoric', 'egg': '/images/sae/eggs/stag-egg-s.webp'}, {'id': '1578000383215804437-0', 'at': '2026-12-03T10:50:07.000Z', 'pet': 'tralaledon', 'mut': None, 'kg': None, 'biome': 'Prehistoric', 'egg': '/images/sae/eggs/tralaledon-egg-s.webp'}, {'id': '1577997862720118877', 'at': '2026-12-03T10:40:05.000Z', 'pet': 'gargoyle', 'mut': None, 'kg': None, 'biome': 'Angels & Demons', 'egg': '/images/sae/eggs/gargoyle-egg-s.webp'}, {'",
+    "spawnJsonPreview": "{'v': 1, 'updatedAt': '2026-12-04T07:21:36.798Z', 'total': 5000, 'since': '2026-10-30T12:45:05.000Z', 'startedAt': '2026-11-24T20:40:08.875Z', 'discord': 'https://discord.gg/2vjsj8EeDv', 'spawns': [{'id': '1578307411377389663-1', 'at': '2026-12-04T07:10:08.000Z', 'pet': 'yeti', 'mut': None, 'kg': None, 'biome': 'Prehistoric', 'egg': '/images/sae/eggs/yeti-egg-s.webp'}, {'id': '1578307411377389663-0', 'at': '2026-12-04T07:10:08.000Z', 'pet': 'tralaledon', 'mut': None, 'kg': None, 'biome': 'Prehistoric', 'egg': '/images/sae/eggs/tralaledon-egg-s.webp'}, {'id': '1578304887689838705-1', 'at': '2026-12-04T07:00:06.000Z', 'pet': 'pegasus', 'mut': None, 'kg': None, 'biome': 'Volcano', 'egg': '/images/sae/eggs/pegasus-egg-s.webp'}, {'id': '1578304887689838705-0', 'at': '2026-12-04T07:00:06.000Z', 'pet': 'cerberus', 'mut': None, 'kg': None, 'biome': 'Volcano', 'egg': '/images/sae/eggs/cerberus-egg-s.webp'}, {'id': '1578302379550445571-1', 'at': '2026-12-04T06:50:09.000Z', 'pet': 't-rex', 'mut': None, 'kg': None, 'biome': 'Prehistoric', 'egg': '/images/sae/eggs/t-rex-egg-s.webp'}, {'id': '1578302379550445571-0', 'at': '2026-12-04T06:50:09.000Z', 'pet': 'razorfang', 'mut': None, 'kg': None, 'biome': 'Prehistoric', 'egg': '/images/sae/eggs/razorfang-egg-s.webp'}, {'id': '1578301129824018496-2', 'at': '2026-12-04T06:45:11.000Z', 'pet': 'gargoyle', 'mut': 'Enchanted', 'kg': None, 'biome': 'Enchanted Forest', 'egg': '/images/sae/eggs/gargoyle-egg-s.webp'}, {'id': '1578301129824018496-1', 'a",
     "transportHints": [
       "/spawns",
       "/spawns.json"
